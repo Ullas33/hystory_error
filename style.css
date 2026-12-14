@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2f2f2;
+    color: black;
+    transition: 0.3s;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+h1 {
+    color: #333;
+}
+
+.dark {
+    background: #222;
+    color: white;
+}
+
+.dark h1 {
+    color: white;
+}
+
+body.dark {
+    background: #222 !important;
+    color: white;
+}
